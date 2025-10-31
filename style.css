@@ -1,0 +1,380 @@
+@font-face {
+    font-family: 'MiguerSans';
+    src: url('./MiguerSans-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'MiguerSans', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+*::selection {
+    color: #fff;
+    background: black;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+#nav{
+    width: 100%;
+    /* background-color: aliceblue; */
+    position: fixed;
+    z-index: 100;
+    padding: 25px ; 
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+#nav #nav-part2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+#nav-part2  #links a{
+    text-transform: uppercase;
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: 500;
+    margin: 0 30px;
+}
+
+#links{
+    padding: 20px;
+}
+
+#icons{
+    padding: 15px;
+    border-radius: 50px;
+    background-color: #fff;
+}
+
+#nav-part2 #icons i{
+    font-weight: 100;
+    font-size: 24px;
+    margin: 0 20px;
+}
+
+#cursor{
+    height: 150px;
+    width: 150px;
+    background-color: antiquewhite;
+    border-radius: 50%;
+    position: fixed;
+    transform: translate(-50%, -50%) scale(0);
+}
+
+#page1 {
+    min-height: 100vh; /* changed from min-width */
+    width: 100vw;
+    position: relative;
+    padding: 0 3vw;
+    padding-top: 18vh;
+}
+
+#page1 h1 {
+    font-size: 12vw;
+    text-transform: uppercase;
+    line-height: 15vh;
+    letter-spacing: -5px;
+    color: black;
+}
+
+#video-container {
+    height: 100vh;
+    width: 100%;
+    margin-top: 1vw;
+    overflow: hidden;
+    position: relative;
+}
+
+#video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    max-width: 100%;
+}
+
+#video-container #play {
+    padding: 3vw 2vw;
+    background-color: black;
+    color: white;
+    font-size: 1.5vw;
+    position: fixed;
+    border-radius: 50%;
+    opacity: 0;
+    scale: 0;
+}
+
+#page2 {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 3vw 1vw;
+    justify-content: space-between;
+}
+
+#page2 .elem {
+    height: 80vh;
+    width: 31%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#page2 .elem img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: scale(1.2);
+}
+
+ #page2 .elem .dets{
+    height: 50px;
+    width: 70%;
+    position: absolute;
+    z-index: 10;
+    background-color: black;
+    height: 50px;
+    border-radius: 45px;
+    opacity: 0.7;
+}
+
+#page2 .elem .dets h2{
+    color: white;
+    text-transform: none;
+    font-weight: 200;
+    letter-spacing: 1px;
+    padding-left: 30px;
+    line-height: 50px;
+}
+
+#line {
+  width: 100%;
+  min-height: 0vh;
+  /* background-color: rgb(255, 255, 255); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.line-container1 {
+  width: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+}
+
+.line-container1 h3 {
+  text-transform: none;
+  font-weight: 600;
+  color: black;
+  letter-spacing: 1px;
+}
+
+.line-container1 hr {
+  flex: 1;
+  height: 2px;
+  width: 100%;
+  background-color: black;
+  border: none;
+  margin: 0 20px;
+  opacity: 0.5;
+}
+
+#page3{
+    min-height: 120vh;
+    width: 100vw;
+    position: relative;
+     display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+
+.child{
+    height: 55vh;
+    width: 40vw;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.child img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    }
+
+#page4 {
+  min-height: 50vh;
+  width: 100vw;
+  background-color: rgb(255, 255, 255);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  padding-top: 60px; 
+  gap: 50px; 
+}
+
+.line-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 80%;
+  gap: 20px;
+}
+
+.line-container h3 {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.line-container hr {
+  flex: 1;
+  border: none;
+  height: 2px;
+  background-color: black;
+  opacity: 0.5;
+}
+
+.footer-content {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.footer-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #333;
+  margin-bottom: 20px;
+  opacity: 0.9;
+}
+
+.copyright {
+  font-size: 0.9rem;
+  color: #555;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: black;
+  font-size: 22px;
+  border: 2px solid black;
+  border-radius: 50%;
+  height: 55px;
+  width: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+  background-color: black;
+  color: white;
+  transform: translateY(-5px) scale(1.1);
+}
+
+
+
+/* ------------------ RESPONSIVE (TABLET) ------------------ */
+@media (max-width: 1024px) {
+    #page1 h1 {
+        font-size: 14vw;
+        line-height: 16vh;
+    }
+
+    #video-container {
+        height: 70vh;
+    }
+
+    #video-container #play {
+        font-size: 3vw;
+        padding: 4vw 3vw;
+    }
+
+    #page2 .elem {
+        aspect-ratio: 4 / 5;
+    }
+}
+
+/* ------------------ RESPONSIVE (MOBILE) ------------------ */
+@media (max-width: 600px) {
+    #page1 {
+        width: 100vw;
+        min-height: 100vh;
+        padding: 0 2vw;
+        padding-top: 22vh;
+    }
+
+    #page1 h1 {
+        font-size: 16vw;
+        line-height: 22vh;
+        letter-spacing: -3px;
+    }
+
+    #video-container {
+        height: 30vh;
+        margin-top: 3vw;
+        overflow: hidden;
+    }
+
+    #video-container #play {
+        padding: 6vw 5vw;
+        font-size: 4vw;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        opacity: 1;
+        transform: scale(1) translate(-50%, -50%);
+    }
+
+    #page2 {
+        flex-direction: column;
+        gap: 5vw;
+        padding: 5vw 3vw;
+    }
+
+    #page2 .elem {
+        width: 100%;
+        height: 80vh;
+        aspect-ratio: auto;
+    }
+
+    #page2 .elem img {
+        transform: scale(1.05);
+    }
+}
